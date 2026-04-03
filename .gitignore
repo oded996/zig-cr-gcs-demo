@@ -1,0 +1,14 @@
+# Zig build artifacts
+zig-out/
+zig-cache/
+.zig-cache/
+# Binary files
+*.o
+*.obj
+*.exe
+# Sensitive or temporary files
+bucket_name.txt
+bucket_name_wlhe.txt
+hello.txt
+# Others
+.DS_Store
